@@ -1,0 +1,13 @@
+import matplotlib.pyplot as plt
+import rasterio
+
+with rasterio.open("data/processed/ndvi.tif") as src:
+    ndvi = src.read(1, masked=True)
+
+fig, ax = plt.subplots(figsize=(7, 8))
+image = ax.imshow(ndvi, cmap="RdYlGn", vmin=-0.2, vmax=0.9)
+fig.colorbar(image, ax=ax, label="NDVI")
+ax.set_title("Vegetation index (NDVI), Ibadan North")
+ax.set_axis_off()
+fig.savefig("Month03/week12/ndvi_map.png", dpi=150, bbox_inches="tight")
+print("saved ndvi_map.png")

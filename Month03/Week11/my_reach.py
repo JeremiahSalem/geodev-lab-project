@@ -1,6 +1,6 @@
 import geopandas as gpd
 
-BUFFER_M = 2000  # the tutor's distance; change it to match your own threshold
+BUFFER_M = 1000  #  not a standard distance, just an accessible distance
 
 # ---------- Part 1: the tutor's script, wards -> urban LGAs, facilities -> waste points ----------
 lga_all = gpd.read_file("data/raw/Edo_state_LGAs.shp").to_crs(epsg=32631)

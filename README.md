@@ -26,35 +26,13 @@ Built over twelve months with Geodev Lab Africa, cohort one.
 
 >This week 9 finally gave clarity to what I was doing for the last three weeks, separating my code into small functions that does one clear job, easy to name, understand and fix made the difference. I'll review the past weeks with this understanding and see what comes out.
 
-## Month 2: Geospatial Python Automation
-- [x] Week10; Geopandas Loaded, checked, joined and mapped waste collection points, Benin city.
-- [x] week11; CRS checks and spatial resolution
+# Month 3: Geospatial Python Automation
 
-### CRS
-All raw layers arrived in EPSG:4326. I reprojected everything to EPSG:32631 (WGS 84 / UTM zone 31N).
-estimate_utm_crs() suggested the same code, and Benin City (about 5.6 E) lies inside zone 31N (0 to 6 E).
-Edo State straddles 6 E, so the far east of the state is slightly more distorted, but the study area is not affected.
-Check: the LGA layer gives Edo State as 19,595 km2, within about 0.2% of the published 19,559 km2.
+- [x] [Week 10](Month3/Week10): GeoPandas. Loaded, checked, clipped and mapped my [waste collection points in Benin City](Month3/Week10/waste_points_zoom_map.png) in code.
+- [x] [Week 11](Month3/Week11): CRS and spatial operations. Reprojected to EPSG:32631, [counted points per LGA](Month3/Week11/my_count.py) (Oredo 34, Egor 4, Ikpoba-Okha 0) and [mapped the settlement area beyond 2 km](Month3/Week11/uncovered_map.png) of a point. Limitation: the layer has only 38 OSM points, so the results reflect mapping coverage as much as service.
+- [x] [Week 12](Month3/Week12): Rasters. Computed [NDVI](Month3/Week12/ndvi_benin_map.png) from Landsat 9 and summarised [elevation and NDVI per LGA](Month3/Week12/my_zonal_stats.py).
 
-### Results
-- Points per LGA (my_count.py): Oredo 34, Egor 4, Ikpoba-Okha 0. Total counted: 38 of 38.
-- Coverage gap (my_reach.py), 2,000 m buffer around the waste points: 93.7% of the three LGAs lies beyond the buffer.
-  Measured on settlement area only, 84.5% lies beyond it (Oredo 60.7%, Egor 81.2%, Ikpoba-Okha 96.4%).
-- Geometry validity (my_validity.py): 0 invalid geometries in settlements, study area, roads and waste points. No repair was needed.
 
-### Why 2,000 m
-2,000 m is the outer limit of the accessibility bands I use in this project (0-500 m, 500 m-1 km, 1-2 km, over 2 km),
-so anything beyond it counts as potentially underserved. It is my own threshold, not an official standard.
-
-### Outputs
-- data/processed/uncovered_areas_UTM31.gpkg (layers: uncovered_lga, uncovered_settlements)
-- Month03/Week11/uncovered_map.png
-
-### Limitation
-The analysis rests on 38 OpenStreetMap waste collection points, all in Oredo and Egor, inside a box of about 5.3 km by 6.9 km.
-Ikpoba-Okha has none, yet it is about 70% of the study area, so its 0 count more likely reflects unmapped points than absent service.
-The buffer also measures straight-line distance, not walking or road distance, so real access is probably worse than shown.
-The percentages describe where OSM has mapped points as much as where service exists.
 
 
 See [project-brief.md](project-brief.md) for the full brief.

@@ -4,8 +4,8 @@ from matplotlib.patches import Patch
 from matplotlib.lines import Line2D
 from pathlib import Path
 
-BUFFER_M = 1000  # metres; change it to the distance you want to report
-UNCOVERED_COLOR = "#1FD71967"  # green; change it here for another colour
+BUFFER_M = 1000  # metres
+UNCOVERED_COLOR = "#1FD71967"  # green
 
 # ---------- Load ----------
 lga_all = gpd.read_file("data/raw/Edo_state_LGAs.shp").to_crs(epsg=32631)

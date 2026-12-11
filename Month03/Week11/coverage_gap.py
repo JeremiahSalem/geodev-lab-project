@@ -8,7 +8,7 @@ facilities = gpd.read_file(
 wards["area_km2"] = wards.area / 1000000
 
 reach = facilities[["geometry"]].copy()
-reach["geometry"] = reach.buffer(2000)
+reach["geometry"] = reach.buffer(1000)
 reach = reach.dissolve()
 
 uncovered = gpd.overlay(wards, reach, how="difference")

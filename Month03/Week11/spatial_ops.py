@@ -7,7 +7,7 @@ facilities = gpd.read_file(
 
 #buffer operation
 reach = facilities.copy()
-reach["geometry"] = facilities.buffer(2000)
+reach["geometry"] = facilities.buffer(1000)
 print("buffer", len(reach), "facilities")
 
 # count the facilities per ward

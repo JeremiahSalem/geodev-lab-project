@@ -41,7 +41,7 @@ From the repository root: `uv run Month03/Week12/my_zonal_stats.py`
 - My DEM was in EPSG:4326 and the Landsat bands in EPSG:32632, but my study area is EPSG:32631. I reprojected only the DEM and moved my vector layers to the Landsat CRS when combining, so the Landsat pixels were not resampled.
 
 ## side notes
-- 
+
 - DEM: my_dem.tif (EPSG:4326, 1 arc-second, 3601 x 3601) reprojected to EPSG:32631 at 30 m with bilinear resampling -> data/processed/my_dem_UTM31.tif. Elevation range -9 to 443 m before, -7 to 440 m after. Negative values inland are DEM noise. Covers about 99.5% of the study area (southern edge missing).
 
 - NDVI: Landsat 9 scene LC09_L2SP_189056_20250111 (11 Jan 2025, dry season), (B5 - B4) / (B5 + B4) with the Collection 2 scale 0.0000275 and offset -0.2. Whole tile, EPSG:32632, 30 m, nodata -9999 -> data/processed/ndvi_benin.tif. Range -0.614 to 0.883, tile mean 0.515. No cloud mask (QA band not downloaded).

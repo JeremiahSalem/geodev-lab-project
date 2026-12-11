@@ -27,7 +27,7 @@ From the repository root: `uv run Month03/Week11/my_reach.py`
 
 ## What I found
 - 38 OSM waste points in the study area: Oredo 34, Egor 4, Ikpoba-Okha 0.
-- 93.7% of the three LGAs lies beyond 2 km of a point. Measured on settlement area only, it is 84.5% (Oredo 60.7%, Egor 81.2%, Ikpoba-Okha 96.4%).
+- 97% of the three LGAs lies beyond 1 km of a point. Measured on settlement area only, it is 92.5% (Oredo 76.36%, Egor 94.57%, Ikpoba-Okha 99.25%).
 - No invalid geometries in settlements, study area, roads or waste points.
 - Reprojecting from EPSG:4326 to EPSG:32631 matched the published area of Edo State to within about 0.2%.
 

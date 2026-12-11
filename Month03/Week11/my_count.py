@@ -1,6 +1,6 @@
 import geopandas as gpd
 
-BUFFER_M = 2000  # metres, same as the tutor's script
+BUFFER_M = 1000  # metres
 
 lga_all = gpd.read_file("data/raw/Edo_state_LGAs.shp").to_crs(epsg=32631)
 lga_all.columns = lga_all.columns.str.strip()

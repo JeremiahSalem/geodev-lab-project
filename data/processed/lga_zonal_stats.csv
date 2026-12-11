@@ -1,0 +1,4 @@
+lganame,mean_elevation_m,min_elevation_m,max_elevation_m,pixels_elevation_m,mean_ndvi,min_ndvi,max_ndvi,pixels_ndvi
+Ikpoba-Okha,38.6,2.0,120.0,892522,0.527,-0.21,0.878,899762
+Oredo,43.5,6.0,106.0,277715,0.458,-0.111,0.839,278166
+Egor,86.5,31.0,122.0,103477,0.312,-0.084,0.764,103621

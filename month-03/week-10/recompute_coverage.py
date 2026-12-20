@@ -1,6 +1,6 @@
 import geopandas as gpd
 
-BUFFER_M = 1000  # set this to the buffer distance you used in QGIS, in metres
+BUFFER_M = 1000  # metres
 
 settlements = gpd.read_file("data/processed/settlement_extent_urban_UTM31.gpkg")
 waste = gpd.read_file("data/processed/Waste_collection_point_urban_UTM31.gpkg")

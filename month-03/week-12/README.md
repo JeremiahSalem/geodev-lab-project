@@ -28,7 +28,7 @@
 - [x] `ndvi_tile_map.png` and `ndvi_benin_map.png`: The two NDVI maps.
 
 ## How to run it
-From the repository root: `uv run Month03/Week12/my_zonal_stats.py`
+From the repository root: `uv run month-03/week-12/my_zonal_stats.py`
 
 ## What I found
 - Inside the study area, elevation runs from 2 to 122 m (mean 43.6 m). My 38 waste points sit at 50 to 99 m (mean 78.7 m).

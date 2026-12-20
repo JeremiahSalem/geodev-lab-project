@@ -47,8 +47,8 @@ def draw(data, extent, title, filename, point_size):
     print("saved", filename)
 
 
-Path("Month03/week12").mkdir(parents=True, exist_ok=True)
+Path("month-03/week-12").mkdir(parents=True, exist_ok=True)
 draw(ndvi_tile, tile_extent, "NDVI, whole Landsat 9 tile\n11 January 2025",
-     "Month03/week12/ndvi_tile_map.png", 4)
+     "month-03/week-12/ndvi_tile_map.png", 4)
 draw(ndvi_zoom, zoom_extent, "Vegetation index (NDVI), Benin City urban LGAs\nLandsat 9, 11 January 2025",
-     "Month03/week12/ndvi_benin_map.png", 12)
+     "month-03/week-12/ndvi_benin_map.png", 12)

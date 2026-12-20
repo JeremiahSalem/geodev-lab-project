@@ -20,10 +20,10 @@
 - [x] `my_uncovered_map.py`: Saves the uncovered settlement areas as a layer and maps them in red.
 
 ## Reason for using a 1 km buffer
-1 km is the outer limit of the accessibility bands I use in this project (0-500 m, 500 m-1 km). It is my own threshold, not an official standard, and it measures straight-line distance, not actual travel distance.
+1 km is the outer limit of the accessibility bands I use in this project (0-500 m, 500 m, 1000 m). It is my own threshold, not an official standard, and it measures straight-line distance, not actual travel distance.
 
 ## How to run it
-From the repository root: `uv run Month03/Week11/my_reach.py`
+From the repository root: `uv run month-03/week-11/my_reach.py`
 
 ## What I found
 - 38 OSM waste points in the study area: Oredo 34, Egor 4, Ikpoba-Okha 0.

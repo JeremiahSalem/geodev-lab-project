@@ -23,7 +23,7 @@
 - [x] `waste_points_map.png` and `waste_points_zoom_map.png`: The two maps.
 
 ## How to run it
-From the repository root: `uv run Month03/Week10/my_make_map.py`
+From the repository root: `uv run month-03/week-10/my_make_map.py`
 
 ## What I found
 - Clipping to the three urban LGAs (Oredo, Egor, Ikpoba-Okha) cut settlements from 26,769 to 19,067 and roads from 30,228 to 22,231. All 38 waste points stayed.

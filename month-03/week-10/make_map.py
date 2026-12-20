@@ -10,5 +10,5 @@ facilities.plot(ax=ax, color="#E98886", markersize=18)
 ax.set_title("Health facilities in Ibadan North")
 ax.set_axis_off() 
 
-fig.savefig("month03/week10/facilities_map.png", dpi=150, bbox_inches="tight")
+fig.savefig("month-03/week-10/facilities_map.png", dpi=150, bbox_inches="tight")
 print("map saved") 

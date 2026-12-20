@@ -73,6 +73,6 @@ ax.legend(handles=handles, loc="lower left", frameon=False, fontsize=8)
 ax.set_title("Settlement areas beyond reach of a waste collection point, Benin City")
 ax.set_axis_off()
 
-Path("Month03/Week11").mkdir(parents=True, exist_ok=True)
-fig.savefig("Month03/Week11/uncovered_map.png", dpi=150, bbox_inches="tight")
+Path("month-03/week-11").mkdir(parents=True, exist_ok=True)
+fig.savefig("month-03/week-11/uncovered_map.png", dpi=150, bbox_inches="tight")
 print("map saved")

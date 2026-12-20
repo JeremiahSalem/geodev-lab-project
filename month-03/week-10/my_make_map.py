@@ -14,7 +14,7 @@ waste = gpd.read_file(
 roads = gpd.read_file("data/processed/roads_urban_UTM31.gpkg", layer="roads_urban_UTM31")
 roads = roads[roads["highway"].notna()]  # drops rivers, pipelines and power lines
 
-out_dir = Path("Month03/Week10")
+out_dir = Path("month-03/week-10")
 out_dir.mkdir(parents=True, exist_ok=True)
 
 SETTLEMENT_COLOR = "#89EAF3"

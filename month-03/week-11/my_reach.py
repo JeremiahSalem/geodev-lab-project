@@ -55,3 +55,5 @@ settle["settlement_uncovered_pct"] = (
     settle["settlement_uncovered_km2"] / settle["settlement_km2"] * 100
 ).round(3)
 print(settle.round(2))
+total_settle = settle["settlement_uncovered_km2"].sum() / settle["settlement_km2"].sum() * 100
+print("Uncovered share of settlement area, all three LGAs:", round(total_settle, 1), "%")

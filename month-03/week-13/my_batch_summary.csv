@@ -1,0 +1,5 @@
+file,status,points,message
+bad_columns.csv,failed,,"missing columns: ['latitude', 'longitude']"
+Egor.csv,done,4,
+Oredo.csv,done,34,
+point_outside_edo.csv,failed,,1 point(s) outside the Edo State box: check for swapped coordinates or a wrong location

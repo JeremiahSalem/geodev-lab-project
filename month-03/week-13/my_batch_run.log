@@ -1,0 +1,6 @@
+2026-12-20 21:56:04,164 INFO === run started: data\processed\my_lga_csv -> data\processed\my_lga_points ===
+2026-12-20 21:56:04,181 ERROR failed on bad_columns.csv: missing columns: ['latitude', 'longitude']
+2026-12-20 21:56:04,597 INFO converted Egor.csv: 4 points
+2026-12-20 21:56:04,714 INFO converted Oredo.csv: 34 points
+2026-12-20 21:56:04,722 ERROR failed on point_outside_edo.csv: 1 point(s) outside the Edo State box: check for swapped coordinates or a wrong location
+2026-12-20 21:56:04,774 INFO Finished 4 files in 0.6 seconds | done: 2 | skipped: 0 | failed: 2

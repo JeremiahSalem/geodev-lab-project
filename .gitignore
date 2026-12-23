@@ -13,3 +13,10 @@ __pycache__/
 .DS_Store
 Thumbs.db
 .vscode/
+
+# Week 13: converted GeoPackages are rebuilt by the batch scripts
+data/processed/lga_points/
+data/processed/my_lga_points/
+
+# VS Code workspace
+*.code-workspace
